@@ -1,0 +1,6 @@
+{
+  "username": "your_user",
+  "password": "your_password",
+  "max_price": 500000,
+  "payment_method": "COD"
+}
